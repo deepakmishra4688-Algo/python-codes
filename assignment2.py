@@ -67,7 +67,7 @@ for i in range (1,100):
     if i%3 == 0 and i%5 == 0:
         print(i)'''
 
-while True:
+'''while True:
     text = input("Enter a number (or 'Quit' to stop) : ")
 
     if text == "Quit":
@@ -81,5 +81,48 @@ while True:
         print("Negative")
     else:
         print("Zero")
+'''
+
+'''def calculator (a,b, operation):
+    if operation == "+":
+       return a + b
+    if operation == "-":
+           return a - b
+    if operation == "*":
+           return a * b
+    if operation == "%":
+           return a % b
+    if operation == "/":
+           if b == 0:
+            return "zero is not divided"
+           return a/b
+    return "Galat operation"
+
+print(calculator(10,5, "+"))
+'''
 
 
+'''def is_prime(n):
+   if n < 2:
+        return False
+
+   for i in range(2, n):
+     if n % i == 0:
+         return False
+    
+     return True
+
+print(is_prime(12))'''
+
+secret = 17
+
+while True:
+    guess = int(input("Guess the number: "))
+
+    if guess > secret:
+        print("Too high")
+    elif guess < secret:
+        print("Too low")
+    else:
+        print("Correct")
+        break
