@@ -52,7 +52,7 @@ print(avg (6,8,9))'''
 
 #waf to print factorial of "n"
 
-
+'''
 def calc_factorial(n):
     fact = 1
     for i in range (1, n + 1 ):
@@ -60,8 +60,11 @@ def calc_factorial(n):
     return fact
 
 n = int (input("enter n: "))
-print (calc_factorial(n))
+print (calc_factorial(n))'''
 
+
+
+    
 
 
 
