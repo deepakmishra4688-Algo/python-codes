@@ -114,7 +114,7 @@ print(calculator(10,5, "+"))
 
 print(is_prime(12))'''
 
-secret = 17
+'''secret = 17
 
 while True:
     guess = int(input("Guess the number: "))
@@ -125,4 +125,13 @@ while True:
         print("Too low")
     else:
         print("Correct")
-        break
+        break'''
+   
+def calculate_bill(prices, discount=0):
+    subtotal = sum(prices)   
+    if discount > 0:
+        total = subtotal*(1-discount/100)
+    else:
+        total = subtotal
+    return round(total,2) 
+print(calculate_bill([223],96))
