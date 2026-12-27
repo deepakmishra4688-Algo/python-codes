@@ -140,7 +140,7 @@ print(sum_avg([23,10,30]))'''
 print(digit_sum(1234567))'''
 
 
-#POSITIONG ARGUMENTS
+'''#POSITIONG ARGUMENTS
 
 def info(name,age):
     print(name,age)
@@ -276,5 +276,157 @@ print(add3(*[1,2,3]))
 def profile(name,age):
     print(name,age)
 profile(**{"name": "aman","age": 20})
+
+def q1():
+    x = 5
+    print(x)
+q1()
+
+
+
+college = "lncte"
+def q2():
+    print(college)
+q2()
+
+x = 10
+def q3():
+    x = 20
+    print("local:",x)
+q3()
+print("global:",x)
+
+
+def q4():
+    secret = 1
+q4()
+try:
+    print(secret)
+except NameError as e:
+    print(e)
+
+counter = 0
+def q5():
+    global counter
+    counter += 1
+q5()
+print(counter)
+
+
+balance = 5000
+def deposit (amt):
+    global balance
+    balance += amt
+deposit(50000000000000)
+print(balance)
+
+
+def withdraw(amt):
+    global balance
+    if amt <= balance:
+        balance -= amt
+    else:
+        print("balance kam hai")
+withdraw(3456)
+print(balance)
+
+
+def q8():
+    count = 0
+    def inner():
+        nonlocal count
+        count += 1
+    inner()
+    print(count)
+q8()
+
+
+level = "global"
+def q9():
+    mid = "enclosing"
+    def inner():
+        low = "local"
+        print(level,mid,low)
+
+    inner()
+q9()
+
+def increase(c):
+    return c+1
+c = increase(9)
+print(c)'''
+#Lamda
+
+#square
+
+square = lambda x : x*x
+print(square(9))
+
+
+#add
+
+add =lambda a,b : a+b
+print(add(3,7)) 
+
+
+#cube
+
+cube = lambda x : x**3
+print(cube(7))
+
+
+#even check
+
+is_even = lambda x : x%2 == 0
+print(is_even(5))
+
+#big number
+
+bigger = lambda a,b: a if a>b else b
+print(bigger(88,836))
+
+
+#last character
+
+last = lambda s: s[4 :-11]
+print(last("pythondhusgfsdkgdvfd"))
+
+
+#full name
+
+full = lambda f,l : f +" "+ l
+print(full("deepak","mishra"))
+
+#positive negative an dzero
+
+sign = lambda n : "positive" if n>0 else "negative" if n < 0 else "zero"
+print(sign(-2))
+
+#tuple sort
+
+pairs = [(1,30),(2,10),(3,20)]
+pairs.sort(key = lambda p: p[1])
+print(pairs)
+
+#student sort
+
+students =[{"name": "A","marks": 70},{"name": "B","marks": 90}]
+print(sorted(students,key = lambda s: s["marks"]))
+
+
+#map ,filter ,sorted
+
+nums = [1,2,3,4]
+words = ["python","sql","madam","tableau","level"]
+
+
+
+
+
+
+
+
+
+
 
 
